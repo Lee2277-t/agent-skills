@@ -1,5 +1,7 @@
 # My Agent Skills
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/Lee2277-t/agent-skills?display_name=tag)](https://github.com/Lee2277-t/agent-skills/releases)
+
 一组按主题整理、可直接被 agent 加载的技能。
 
 共 **35 个技能**，分 **10 个主题**。大部分来自实际项目里的反复迭代，不含客户数据或私人信息；其中若干技能整理自 MIT / Apache 许可的上游项目，见 [来源说明](SOURCES.md)。
