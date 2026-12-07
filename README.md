@@ -22,7 +22,7 @@
 ```
 
 技能多了以后建议配索引：把上百条描述全塞进系统提示反而稀释注意力。
-配套工具 [skill-hub](https://github.com/Lee2277-t/skill-hub) 只给 agent 装一个入口，按需检索。
+配套工具 [skill-hub](https://github.com/Lee2277-t/skill-hub) 只给 agent 装一个入口，按需检索。完整技能库（含第三方收录与来源记录）见 [skill-library](https://github.com/Lee2277-t/skill-library)。
 
 ## 目录
 
