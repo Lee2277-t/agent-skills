@@ -119,7 +119,7 @@
 
 ## 许可
 
-AGPL-3.0-only。
+MIT。
 
 例外：`skills/02-wechat-miniprogram/小程序项目勘察与上线清单/` 是一个独立的 MIT 项目，按它自带的 LICENSE 使用。
 

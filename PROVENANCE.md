@@ -23,10 +23,10 @@
 
 ## 关于许可
 
-本仓库整体 AGPL-3.0。**有一个例外**：
+本仓库整体 MIT。**有一个例外**：
 
 `skills/02-wechat-miniprogram/小程序项目勘察与上线清单/` 是独立的 MIT 项目
 （`wechat-miniapp-engineering-mcp`，含自带 `LICENSE`），按它自己的 MIT 条款使用，
-不受仓库根目录 AGPL 约束。其余技能均为 AGPL-3.0。
+不受仓库根目录许可证约束。其余技能均为 MIT。
 
-MIT 与 AGPL 兼容：再分发时保留该目录的 MIT 声明即可。
+再分发时保留该目录的 MIT 声明即可。
