@@ -26,4 +26,4 @@ description: 根据当前任务筛选需要读取的技能，检查描述重叠�
 
 只有用户明确要求管理相应 DSH 目录，且路径、影响清单和权限均核对后才另行使用。移动前必须确认源和目标的绝对路径位于预期目录，不能接收任意路径作为技能名。账本无记录代表未知，不代表未使用或应停用。不要仅凭记录或分数自动关闭技能。
 
-按需参考 [任务映射](references/routing-table.md) 与 [DSH 维护资料](references/maintenance.md)；其中历史工具名不保证当前可用。当前范围及原包权利说明见 [_来源.md](_来源.md)。
+按需参考 [任务映射](references/routing-table.md) 与 [DSH 维护资料](references/maintenance.md)；其中历史工具名不保证当前可用。当前范围及原包权利说明见 [SOURCES.md](../../../SOURCES.md)。

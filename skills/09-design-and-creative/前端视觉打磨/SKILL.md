@@ -50,4 +50,4 @@ python scripts/shot.py <本地HTML或URL> --out <新的输出路径.png> --width
 - [网上资源索引](references/sources.md)：GitHub 仓库、工具与学习路径，每条注明取什么。
 - [流程参考](references/workflow.md)：按实际任务裁剪，不机械分批反复询问。
 
-交付说明具体改善、实际检查和未覆盖项，不只报分数。来源与本地整理边界见 [_来源.md](_来源.md)。
+交付说明具体改善、实际检查和未覆盖项，不只报分数。来源与本地整理边界见 [SOURCES.md](../../../SOURCES.md)。

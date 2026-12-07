@@ -30,4 +30,4 @@ description: 审查本地项目准备公开到 GitHub 的文件、密钥风险�
 
 按需读 [发布步骤](references/publish-runbook.md)、[检查清单](references/preflight-checklist.md)、[密钥模式](references/secret-patterns.md)、[README 与 Pages](references/readme-and-pages.md)、[CI 模板](references/ci-templates.md)、[认证参考](references/auth-without-gh.md)。这些是上游资料；环境事实和用户授权以当前会话为准。
 
-交付列出范围、发现与修复、未覆盖项；执行发布时提供远端链接和回读结果。来源及权利边界见 [_来源.md](_来源.md)。
+交付列出范围、发现与修复、未覆盖项；执行发布时提供远端链接和回读结果。来源及权利边界见 [SOURCES.md](../../../SOURCES.md)。
